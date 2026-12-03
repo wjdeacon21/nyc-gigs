@@ -1,190 +1,8 @@
 [
   {
     "artists": [
-      "Leanna Firestone",
-      "Sydney Sprague"
-    ],
-    "venue": "Baby's All Right",
-    "date": "12/1/2026",
-    "time": "11:30 PM"
-  },
-  {
-    "artists": [
-      "What?",
-      "Blahsum",
-      "Rugburn"
-    ],
-    "venue": "Baby's All Right",
-    "date": "12/2/2026",
-    "time": "02:30 AM"
-  },
-  {
-    "artists": [
-      "John Wilson (post-screening talkback)",
-      "Nathan Fielder"
-    ],
-    "venue": "BAM: Brooklyn Academy of Music",
-    "date": "12/2/2026",
-    "time": "12:00 AM"
-  },
-  {
-    "artists": [
-      "Syd",
-      "Hojean"
-    ],
-    "venue": "Brooklyn Paramount",
-    "date": "12/2/2026",
-    "time": "12:00 AM"
-  },
-  {
-    "artists": [
-      "LCD Soundsystem",
-      "Cowboy Hunters"
-    ],
-    "venue": "Brooklyn Steel",
-    "date": "12/2/2026",
-    "time": "12:00 AM"
-  },
-  {
-    "artists": [
-      "Bob Bellerue",
-      "Invisible Scissors",
-      "Katie Porter",
-      "Laura Ortman",
-      "MV Carbon"
-    ],
-    "venue": "Cassette",
-    "date": "12/2/2026",
-    "time": "01:00 AM"
-  },
-  {
-    "artists": [
-      "Webb Crawford",
-      "Eternities",
-      "Invisible Scissors"
-    ],
-    "venue": "Cassette",
-    "date": "12/2/2026",
-    "time": "12:30 AM"
-  },
-  {
-    "artists": [
-      "Kingdom of Giants",
-      "Deadlands",
-      "Holy Wars",
-      "Night Rider"
-    ],
-    "venue": "Gramercy Theatre",
-    "date": "12/1/2026",
-    "time": "11:00 PM"
-  },
-  {
-    "artists": [
-      "Doja Cat",
-      "Latto"
-    ],
-    "venue": "Madison Square Garden",
-    "date": "12/2/2026",
-    "time": "12:30 AM"
-  },
-  {
-    "artists": [
-      "Kathy Zimmer",
-      "Silbin Sandovar"
-    ],
-    "venue": "Mercury Lounge",
-    "date": "12/1/2026",
-    "time": "11:00 PM"
-  },
-  {
-    "artists": [
-      "Ryan Schreiber (author)",
-      "Amanda Petrusich"
-    ],
-    "venue": "Public Records",
-    "date": "12/2/2026",
-    "time": "12:00 AM"
-  },
-  {
-    "artists": [
-      "Jason Mraz"
-    ],
-    "venue": "Rough Trade NYC",
-    "date": "12/1/2026",
-    "time": "11:00 PM"
-  },
-  {
-    "artists": [
-      "Holly Horan",
-      "Ben Higginbotham",
-      "Avangelia"
-    ],
-    "venue": "Sleepwalk",
-    "date": "12/2/2026",
-    "time": "02:00 AM"
-  },
-  {
-    "artists": [
-      "Navy Blue",
-      "Miguel Atwood-Ferguson"
-    ],
-    "venue": "St. Ann & The Holy Trinity",
-    "date": "12/2/2026",
-    "time": "12:00 AM"
-  },
-  {
-    "artists": [
-      "Tim Mountain",
-      "Bambi Is A Sleepwalker"
-    ],
-    "venue": "The Broadway",
-    "date": "12/2/2026",
-    "time": "12:00 AM"
-  },
-  {
-    "artists": [
-      "Coco Smith",
-      "Ava McCoy",
-      "Lev Snowe",
-      "DD Island"
-    ],
-    "venue": "Trans-Pecos",
-    "date": "12/2/2026",
-    "time": "12:00 AM"
-  },
-  {
-    "artists": [
-      "Chris Farren",
-      "Pretty Rude"
-    ],
-    "venue": "TV EYE",
-    "date": "12/2/2026",
-    "time": "12:00 AM"
-  },
-  {
-    "artists": [
-      "Activity",
-      "Beck Zegans",
-      "Psincerity"
-    ],
-    "venue": "Union Pool",
-    "date": "12/2/2026",
-    "time": "12:00 AM"
-  },
-  {
-    "artists": [
-      "Lucy Dacus (all request set)",
-      "Julio Torres",
-      "Infinity Song"
-    ],
-    "venue": "Webster Hall",
-    "date": "12/2/2026",
-    "time": "01:00 AM"
-  },
-  {
-    "artists": [
-      "GIFT",
       "Evolfo",
+      "GIFT",
       "Aubrey Haddard"
     ],
     "venue": "ALPHAVILLE",
@@ -351,6 +169,17 @@
   },
   {
     "artists": [
+      "SUDFA",
+      "Knotted",
+      "Oral",
+      "Natalia Catalan"
+    ],
+    "venue": "Trans-Pecos",
+    "date": "12/3/2026",
+    "time": "12:00 AM"
+  },
+  {
+    "artists": [
       "Blood Rave",
       "Behor",
       "Hostility Index"
@@ -389,15 +218,6 @@
   },
   {
     "artists": [
-      "The Rat Utopia Experiment",
-      "Rat Sauce"
-    ],
-    "venue": "Baby's All Right",
-    "date": "12/3/2026",
-    "time": "11:30 PM"
-  },
-  {
-    "artists": [
       "Billboard Style",
       "Council on Foreign Relations",
       "Sure What"
@@ -405,6 +225,15 @@
     "venue": "Baby's All Right",
     "date": "12/4/2026",
     "time": "02:30 AM"
+  },
+  {
+    "artists": [
+      "The Rat Utopia Experiment",
+      "Rat Sauce"
+    ],
+    "venue": "Baby's All Right",
+    "date": "12/3/2026",
+    "time": "11:30 PM"
   },
   {
     "artists": [
@@ -454,6 +283,15 @@
   },
   {
     "artists": [
+      "Darius (DJ set)",
+      "Orson"
+    ],
+    "venue": "Elsewhere",
+    "date": "12/4/2026",
+    "time": "03:30 AM"
+  },
+  {
+    "artists": [
       "Static Dress",
       "I Promised The World",
       "september is the only time i dont think of you",
@@ -462,15 +300,6 @@
     "venue": "Elsewhere",
     "date": "12/4/2026",
     "time": "12:00 AM"
-  },
-  {
-    "artists": [
-      "Darius (DJ set)",
-      "Orson"
-    ],
-    "venue": "Elsewhere",
-    "date": "12/4/2026",
-    "time": "03:30 AM"
   },
   {
     "artists": [
@@ -566,6 +395,14 @@
   },
   {
     "artists": [
+      "Tinashe (in conversation)"
+    ],
+    "venue": "Rough Trade NYC",
+    "date": "12/3/2026",
+    "time": "07:00 PM"
+  },
+  {
+    "artists": [
       "Caspian",
       "Industries of the Blind",
       "The Infinity Ring"
@@ -622,6 +459,18 @@
   },
   {
     "artists": [
+      "Sacred holes",
+      "wackoes",
+      "Bbpue",
+      "Cranes",
+      "Newton Bersch"
+    ],
+    "venue": "Trans-Pecos",
+    "date": "12/4/2026",
+    "time": "12:00 AM"
+  },
+  {
+    "artists": [
       "Eliza McLamb",
       "Lily Konigsberg"
     ],
@@ -668,6 +517,15 @@
   },
   {
     "artists": [
+      "Marianne Beaulieu",
+      "ickypop"
+    ],
+    "venue": "Baby's All Right",
+    "date": "12/4/2026",
+    "time": "11:30 PM"
+  },
+  {
+    "artists": [
       "$ANCTUARY",
       "Massie",
       "first president of japan",
@@ -676,15 +534,6 @@
     "venue": "Baby's All Right",
     "date": "12/5/2026",
     "time": "02:00 AM"
-  },
-  {
-    "artists": [
-      "Marianne Beaulieu",
-      "ickypop"
-    ],
-    "venue": "Baby's All Right",
-    "date": "12/4/2026",
-    "time": "11:30 PM"
   },
   {
     "artists": [
@@ -793,6 +642,14 @@
     "venue": "Good Room",
     "date": "12/5/2026",
     "time": "03:00 AM"
+  },
+  {
+    "artists": [
+      "House of Heavy"
+    ],
+    "venue": "Gramercy Theatre",
+    "date": "12/5/2026",
+    "time": "04:00 AM"
   },
   {
     "artists": [
@@ -994,6 +851,17 @@
   },
   {
     "artists": [
+      "The Drin",
+      "Shirese",
+      "Laughing Cocks",
+      "ZZ Haze"
+    ],
+    "venue": "Trans-Pecos",
+    "date": "12/5/2026",
+    "time": "12:00 AM"
+  },
+  {
+    "artists": [
       "Crush3d",
       "4ever",
       "Eev Frances",
@@ -1003,17 +871,6 @@
     "venue": "Trans-Pecos",
     "date": "12/5/2026",
     "time": "04:00 AM"
-  },
-  {
-    "artists": [
-      "The Drin",
-      "Shirese",
-      "Laughing Cocks",
-      "ZZ Haze"
-    ],
-    "venue": "Trans-Pecos",
-    "date": "12/5/2026",
-    "time": "12:00 AM"
   },
   {
     "artists": [
@@ -1110,8 +967,8 @@
   },
   {
     "artists": [
-      "Malibu",
-      "Kelly Moran"
+      "Sam Quealy",
+      "Jack Powers"
     ],
     "venue": "Elsewhere",
     "date": "12/6/2026",
@@ -1119,8 +976,8 @@
   },
   {
     "artists": [
-      "Sam Quealy",
-      "Jack Powers"
+      "Malibu",
+      "Kelly Moran"
     ],
     "venue": "Elsewhere",
     "date": "12/6/2026",
@@ -1145,6 +1002,15 @@
     "venue": "Good Room",
     "date": "12/6/2026",
     "time": "03:00 AM"
+  },
+  {
+    "artists": [
+      "Yacht Lobsters",
+      "Amber Martin"
+    ],
+    "venue": "Gramercy Theatre",
+    "date": "12/6/2026",
+    "time": "12:00 AM"
   },
   {
     "artists": [
@@ -1185,6 +1051,18 @@
     "venue": "Main Drag Music",
     "date": "12/6/2026",
     "time": "12:30 AM"
+  },
+  {
+    "artists": [
+      "L.O.T.I.O.N. Multinational Corporation",
+      "Brain Tourniquet",
+      "No Idols",
+      "Blacksite",
+      "Early Grave"
+    ],
+    "venue": "Market Hotel",
+    "date": "12/6/2026",
+    "time": "12:00 AM"
   },
   {
     "artists": [
@@ -1331,7 +1209,7 @@
     ],
     "venue": "The Bell House",
     "date": "12/6/2026",
-    "time": "02:30 AM"
+    "time": "12:00 AM"
   },
   {
     "artists": [
@@ -1339,7 +1217,7 @@
     ],
     "venue": "The Bell House",
     "date": "12/6/2026",
-    "time": "12:00 AM"
+    "time": "02:30 AM"
   },
   {
     "artists": [
@@ -1383,6 +1261,17 @@
   },
   {
     "artists": [
+      "Harto Falión",
+      "The Dallas Cowboys",
+      "Gods Wisdom",
+      "Touch Nirvana"
+    ],
+    "venue": "Trans-Pecos",
+    "date": "12/6/2026",
+    "time": "12:00 AM"
+  },
+  {
+    "artists": [
       "Brainiac",
       "PAL",
       "Blank Account"
@@ -1396,16 +1285,16 @@
       "Alice Phoebe Lou"
     ],
     "venue": "Union Pool",
-    "date": "12/5/2026",
-    "time": "10:00 PM"
+    "date": "12/6/2026",
+    "time": "01:00 AM"
   },
   {
     "artists": [
       "Alice Phoebe Lou"
     ],
     "venue": "Union Pool",
-    "date": "12/6/2026",
-    "time": "01:00 AM"
+    "date": "12/5/2026",
+    "time": "10:00 PM"
   },
   {
     "artists": [
@@ -1492,6 +1381,16 @@
     "venue": "Good Room",
     "date": "12/6/2026",
     "time": "11:00 PM"
+  },
+  {
+    "artists": [
+      "2DEAD BOYZ",
+      "The Underachievers",
+      "Lord Sko"
+    ],
+    "venue": "Gramercy Theatre",
+    "date": "12/7/2026",
+    "time": "12:00 AM"
   },
   {
     "artists": [
@@ -1726,6 +1625,14 @@
   },
   {
     "artists": [
+      "Laya"
+    ],
+    "venue": "Gramercy Theatre",
+    "date": "12/8/2026",
+    "time": "12:00 AM"
+  },
+  {
+    "artists": [
       "Young M.A.",
       "Tsu Surf",
       "Kocky Ka"
@@ -1742,6 +1649,14 @@
     "venue": "Saint Vitus",
     "date": "12/7/2026",
     "time": "11:00 PM"
+  },
+  {
+    "artists": [
+      "Surprise Guest"
+    ],
+    "venue": "Sleepwalk",
+    "date": "12/8/2026",
+    "time": "02:30 AM"
   },
   {
     "artists": [
@@ -1764,20 +1679,20 @@
   },
   {
     "artists": [
-      "Jeffers Insley"
-    ],
-    "venue": "Baby's All Right",
-    "date": "12/9/2026",
-    "time": "02:30 AM"
-  },
-  {
-    "artists": [
       "Jeffrey Martin",
       "Corey Parsons"
     ],
     "venue": "Baby's All Right",
     "date": "12/8/2026",
     "time": "11:30 PM"
+  },
+  {
+    "artists": [
+      "Jeffers Insley"
+    ],
+    "venue": "Baby's All Right",
+    "date": "12/9/2026",
+    "time": "02:30 AM"
   },
   {
     "artists": [
@@ -1820,9 +1735,8 @@
   },
   {
     "artists": [
-      "Luna",
-      "Starcleaner Reunion",
-      "Jimmy Cicero"
+      "Bike Routes",
+      "Good Sleepy"
     ],
     "venue": "Elsewhere",
     "date": "12/9/2026",
@@ -1830,8 +1744,9 @@
   },
   {
     "artists": [
-      "Bike Routes",
-      "Good Sleepy"
+      "Luna",
+      "Starcleaner Reunion",
+      "Jimmy Cicero"
     ],
     "venue": "Elsewhere",
     "date": "12/9/2026",
@@ -2048,8 +1963,8 @@
   },
   {
     "artists": [
-      "They Are Gutting A Body Of Water",
-      "Taxidermists"
+      "Toni",
+      "Bade"
     ],
     "venue": "Elsewhere",
     "date": "12/10/2026",
@@ -2057,8 +1972,9 @@
   },
   {
     "artists": [
-      "Toni",
-      "Bade"
+      "They Are Gutting A Body Of Water",
+      "Taxidermists",
+      "Mx Lonely"
     ],
     "venue": "Elsewhere",
     "date": "12/10/2026",
@@ -2092,19 +2008,19 @@
   },
   {
     "artists": [
-      "Devkota"
-    ],
-    "venue": "Mercury Lounge",
-    "date": "12/10/2026",
-    "time": "02:00 AM"
-  },
-  {
-    "artists": [
       "Devon Gabriella"
     ],
     "venue": "Mercury Lounge",
     "date": "12/9/2026",
     "time": "11:00 PM"
+  },
+  {
+    "artists": [
+      "Devkota"
+    ],
+    "venue": "Mercury Lounge",
+    "date": "12/10/2026",
+    "time": "02:00 AM"
   },
   {
     "artists": [
@@ -2116,20 +2032,20 @@
   },
   {
     "artists": [
-      "ILUKA"
-    ],
-    "venue": "Night Club 101",
-    "date": "12/10/2026",
-    "time": "12:00 AM"
-  },
-  {
-    "artists": [
       "Joey Cash",
       "DGNR8"
     ],
     "venue": "Night Club 101",
     "date": "12/10/2026",
     "time": "02:30 AM"
+  },
+  {
+    "artists": [
+      "ILUKA"
+    ],
+    "venue": "Night Club 101",
+    "date": "12/10/2026",
+    "time": "12:00 AM"
   },
   {
     "artists": [
@@ -2168,7 +2084,17 @@
   },
   {
     "artists": [
-      "Wieuca"
+      "Nourished By Time"
+    ],
+    "venue": "Stone Circle Theatre",
+    "date": "12/10/2026",
+    "time": "12:00 AM"
+  },
+  {
+    "artists": [
+      "Wieuca",
+      "Nice Shirt",
+      "The Rainclouds"
     ],
     "venue": "The Broadway",
     "date": "12/10/2026",
@@ -2201,6 +2127,17 @@
       "Jady"
     ],
     "venue": "The Sultan Room",
+    "date": "12/10/2026",
+    "time": "12:00 AM"
+  },
+  {
+    "artists": [
+      "sonofmidi",
+      "Do No Harm",
+      "djLE",
+      "Jet Red!"
+    ],
+    "venue": "Trans-Pecos",
     "date": "12/10/2026",
     "time": "12:00 AM"
   },
@@ -2489,7 +2426,8 @@
   {
     "artists": [
       "They Are Gutting A Body Of Water",
-      "Taxidermists"
+      "Taxidermists",
+      "Cash Only Tony's"
     ],
     "venue": "Warsaw",
     "date": "12/11/2026",
@@ -2604,14 +2542,6 @@
   },
   {
     "artists": [
-      "Only Fire"
-    ],
-    "venue": "Elsewhere",
-    "date": "12/12/2026",
-    "time": "03:30 AM"
-  },
-  {
-    "artists": [
       "Mark William Lewis",
       "Slauson Malone 1",
       "Operelly",
@@ -2630,6 +2560,17 @@
     "venue": "Elsewhere",
     "date": "12/12/2026",
     "time": "02:00 AM"
+  },
+  {
+    "artists": [
+      "Only Fire",
+      "Reysha Rami",
+      "Angel Money (DJ Set)",
+      "Flirty800"
+    ],
+    "venue": "Elsewhere",
+    "date": "12/12/2026",
+    "time": "03:30 AM"
   },
   {
     "artists": [
@@ -2653,6 +2594,16 @@
     "venue": "Gold Sounds",
     "date": "12/12/2026",
     "time": "12:30 AM"
+  },
+  {
+    "artists": [
+      "Skilla Baby",
+      "Sada Baby",
+      "Funk Flex"
+    ],
+    "venue": "Gramercy Theatre",
+    "date": "12/12/2026",
+    "time": "12:00 AM"
   },
   {
     "artists": [
@@ -2763,7 +2714,8 @@
   },
   {
     "artists": [
-      "emma who?"
+      "emma who?",
+      "Sara Devoe"
     ],
     "venue": "Night Club 101",
     "date": "12/12/2026",
@@ -2856,6 +2808,17 @@
   },
   {
     "artists": [
+      "Low Presh",
+      "Ceylon Sailor",
+      "The Planes",
+      "Sheffer Stephens"
+    ],
+    "venue": "The Wood Shop",
+    "date": "12/12/2026",
+    "time": "12:00 AM"
+  },
+  {
+    "artists": [
       "LENS",
       "Reid Speed",
       "On The Hunt",
@@ -2869,20 +2832,20 @@
   },
   {
     "artists": [
-      "Low Presh",
-      "Ceylon Sailor",
-      "The Planes",
-      "Sheffer Stephens"
+      "Fran Lebowitz"
     ],
-    "venue": "The Wood Shop",
+    "venue": "Town Hall",
     "date": "12/12/2026",
     "time": "12:00 AM"
   },
   {
     "artists": [
-      "Fran Lebowitz"
+      "Silk",
+      "Sappers",
+      "Svet",
+      "Le Bang"
     ],
-    "venue": "Town Hall",
+    "venue": "Trans-Pecos",
     "date": "12/12/2026",
     "time": "12:00 AM"
   },
@@ -3074,20 +3037,20 @@
   },
   {
     "artists": [
+      "Horse Meat Disco"
+    ],
+    "venue": "Knockdown Center",
+    "date": "12/13/2026",
+    "time": "04:00 AM"
+  },
+  {
+    "artists": [
       "LCD Soundsystem",
       "Victoryland"
     ],
     "venue": "Knockdown Center",
     "date": "12/13/2026",
     "time": "12:00 AM"
-  },
-  {
-    "artists": [
-      "Horse Meat Disco"
-    ],
-    "venue": "Knockdown Center",
-    "date": "12/13/2026",
-    "time": "04:00 AM"
   },
   {
     "artists": [
@@ -3099,6 +3062,17 @@
     "venue": "Main Drag Music",
     "date": "12/13/2026",
     "time": "12:30 AM"
+  },
+  {
+    "artists": [
+      "Shawty Pimp",
+      "Hopper1000",
+      "Centennial Gardens",
+      "DJ Manny"
+    ],
+    "venue": "Market Hotel",
+    "date": "12/12/2026",
+    "time": "11:00 PM"
   },
   {
     "artists": [
@@ -3380,7 +3354,10 @@
   },
   {
     "artists": [
-      "Sunshine Benzi"
+      "Into It. Over It.",
+      "Prawn",
+      "Sports.",
+      "Soiree"
     ],
     "venue": "Elsewhere",
     "date": "12/14/2026",
@@ -3388,10 +3365,7 @@
   },
   {
     "artists": [
-      "Into It. Over It.",
-      "Prawn",
-      "Sports.",
-      "Soiree"
+      "Sunshine Benzi"
     ],
     "venue": "Elsewhere",
     "date": "12/14/2026",
@@ -3582,6 +3556,28 @@
   },
   {
     "artists": [
+      "Tamar Braxton"
+    ],
+    "venue": "Warsaw",
+    "date": "12/14/2026",
+    "time": "02:00 AM"
+  },
+  {
+    "artists": [
+      "Andy Louis",
+      "Cassandra Jenkins",
+      "Darryl Rahn",
+      "Hank Heaven",
+      "Renny Conti",
+      "TOLEDO",
+      "Weinman Family Band"
+    ],
+    "venue": "Baby's All Right",
+    "date": "12/15/2026",
+    "time": "02:30 AM"
+  },
+  {
+    "artists": [
       "Knife Thrower",
       "Ov Love"
     ],
@@ -3642,7 +3638,8 @@
   },
   {
     "artists": [
-      "Haley Heynderickx"
+      "Haley Heynderickx",
+      "John Roseboro"
     ],
     "venue": "Bowery Ballroom",
     "date": "12/16/2026",
@@ -3801,8 +3798,7 @@
   },
   {
     "artists": [
-      "TOKIDOKI",
-      "Anny Warhol (DJ)"
+      "Delicate Steve (holiday show)"
     ],
     "venue": "Pianos",
     "date": "12/17/2026",
@@ -3810,7 +3806,8 @@
   },
   {
     "artists": [
-      "Delicate Steve (holiday show)"
+      "TOKIDOKI",
+      "Anny Warhol (DJ)"
     ],
     "venue": "Pianos",
     "date": "12/17/2026",
@@ -3862,6 +3859,7 @@
   {
     "artists": [
       "GDP",
+      "Fatboi Sharif",
       "Curly Castro",
       "Teller Bank$",
       "NAHReally"
@@ -3877,14 +3875,6 @@
     "venue": "Union Pool",
     "date": "12/17/2026",
     "time": "01:00 AM"
-  },
-  {
-    "artists": [
-      "Night Lovell"
-    ],
-    "venue": "Warsaw",
-    "date": "12/17/2026",
-    "time": "12:00 AM"
   },
   {
     "artists": [
@@ -4002,16 +3992,6 @@
   },
   {
     "artists": [
-      "Devyn Crimson",
-      "Madame Daley",
-      "Voice Memo"
-    ],
-    "venue": "Night Club 101",
-    "date": "12/18/2026",
-    "time": "03:00 AM"
-  },
-  {
-    "artists": [
       "Classic Traffic",
       "Short Porch",
       "Real Burn"
@@ -4019,6 +3999,16 @@
     "venue": "Night Club 101",
     "date": "12/18/2026",
     "time": "12:00 AM"
+  },
+  {
+    "artists": [
+      "Devyn Crimson",
+      "Madame Daley",
+      "Voice Memo"
+    ],
+    "venue": "Night Club 101",
+    "date": "12/18/2026",
+    "time": "03:00 AM"
   },
   {
     "artists": [
@@ -4104,14 +4094,6 @@
   },
   {
     "artists": [
-      "LAZER DIM 700"
-    ],
-    "venue": "Warsaw",
-    "date": "12/18/2026",
-    "time": "12:00 AM"
-  },
-  {
-    "artists": [
       "Stephin Merritt"
     ],
     "venue": "92NY",
@@ -4188,8 +4170,8 @@
       "Dogwood Tales"
     ],
     "venue": "Crossroads",
-    "date": "12/19/2026",
-    "time": "01:00 AM"
+    "date": "12/18/2026",
+    "time": "10:00 PM"
   },
   {
     "artists": [
@@ -4197,8 +4179,8 @@
       "Dogwood Tales"
     ],
     "venue": "Crossroads",
-    "date": "12/18/2026",
-    "time": "10:00 PM"
+    "date": "12/19/2026",
+    "time": "01:00 AM"
   },
   {
     "artists": [
@@ -4328,8 +4310,8 @@
       "Special Guests"
     ],
     "venue": "Public Records",
-    "date": "12/19/2026",
-    "time": "01:30 AM"
+    "date": "12/18/2026",
+    "time": "11:30 PM"
   },
   {
     "artists": [
@@ -4337,8 +4319,8 @@
       "Special Guests"
     ],
     "venue": "Public Records",
-    "date": "12/18/2026",
-    "time": "11:30 PM"
+    "date": "12/19/2026",
+    "time": "01:30 AM"
   },
   {
     "artists": [
@@ -4698,7 +4680,7 @@
     ],
     "venue": "Sony Hall",
     "date": "12/20/2026",
-    "time": "03:00 AM"
+    "time": "01:00 AM"
   },
   {
     "artists": [
@@ -4706,7 +4688,7 @@
     ],
     "venue": "Sony Hall",
     "date": "12/20/2026",
-    "time": "01:00 AM"
+    "time": "03:00 AM"
   },
   {
     "artists": [
@@ -4977,6 +4959,14 @@
   },
   {
     "artists": [
+      "Ksuuvi"
+    ],
+    "venue": "Gramercy Theatre",
+    "date": "12/24/2026",
+    "time": "12:00 AM"
+  },
+  {
+    "artists": [
       "The World Famous Harlem Gospel Choir"
     ],
     "venue": "Sony Hall",
@@ -5063,6 +5053,14 @@
     "venue": "Bowery Ballroom",
     "date": "12/30/2026",
     "time": "12:00 AM"
+  },
+  {
+    "artists": [
+      "Dar Williams"
+    ],
+    "venue": "The Bell House",
+    "date": "12/30/2026",
+    "time": "01:00 AM"
   },
   {
     "artists": [
@@ -5582,6 +5580,16 @@
   },
   {
     "artists": [
+      "Ehiorobo",
+      "Fielded",
+      "Lilith"
+    ],
+    "venue": "Gold Sounds",
+    "date": "1/9/2027",
+    "time": "12:30 AM"
+  },
+  {
+    "artists": [
       "Alan Vuong"
     ],
     "venue": "Mercury Lounge",
@@ -5972,15 +5980,11 @@
   },
   {
     "artists": [
-      "Linda Sikhakhane",
-      "Allison Miller's Boom Tic Boom",
-      "Jeremy Cunningham",
-      "Candice Hoyes",
-      "Alan Braufman"
+      "Slick Rick"
     ],
-    "venue": "City Winery",
-    "date": "1/15/2027",
-    "time": "11:00 PM"
+    "venue": "Brooklyn Bowl",
+    "date": "1/16/2027",
+    "time": "01:00 AM"
   },
   {
     "artists": [
@@ -5989,6 +5993,18 @@
       "Andrew Cyrille",
       "Gretchen Parlato",
       "Cheryl Durongpisitkul"
+    ],
+    "venue": "City Winery",
+    "date": "1/15/2027",
+    "time": "11:00 PM"
+  },
+  {
+    "artists": [
+      "Linda Sikhakhane",
+      "Allison Miller's Boom Tic Boom",
+      "Jeremy Cunningham",
+      "Candice Hoyes",
+      "Alan Braufman"
     ],
     "venue": "City Winery",
     "date": "1/15/2027",
@@ -6363,6 +6379,16 @@
   },
   {
     "artists": [
+      "Funkrust Brass Band",
+      "Conical Cacophony",
+      "Brassica and the Wild Sprouts"
+    ],
+    "venue": "Purgatory",
+    "date": "1/18/2027",
+    "time": "12:00 AM"
+  },
+  {
+    "artists": [
       "Joe Russo's Almost Dead"
     ],
     "venue": "The Capitol Theatre",
@@ -6492,6 +6518,17 @@
   },
   {
     "artists": [
+      "QIRL",
+      "Eevie Echoes & The Locations",
+      "North By North",
+      "Baby Got Back Talk"
+    ],
+    "venue": "The Broadway",
+    "date": "1/21/2027",
+    "time": "12:00 AM"
+  },
+  {
+    "artists": [
       "Temachii"
     ],
     "venue": "Baby's All Right",
@@ -6524,6 +6561,14 @@
   },
   {
     "artists": [
+      "Ollabelle"
+    ],
+    "venue": "(Le) Poisson Rouge",
+    "date": "1/22/2027",
+    "time": "12:00 AM"
+  },
+  {
+    "artists": [
       "Bleech 9:3"
     ],
     "venue": "Mercury Lounge",
@@ -6546,6 +6591,14 @@
     "venue": "Brooklyn Steel",
     "date": "1/23/2027",
     "time": "02:00 AM"
+  },
+  {
+    "artists": [
+      "Joe Bataan"
+    ],
+    "venue": "David Rubenstein Atrium at Lincoln Center",
+    "date": "1/23/2027",
+    "time": "12:30 AM"
   },
   {
     "artists": [
@@ -6586,6 +6639,16 @@
       "Titus Andronicus"
     ],
     "venue": "Starland Ballroom",
+    "date": "1/23/2027",
+    "time": "12:00 AM"
+  },
+  {
+    "artists": [
+      "Nai'a",
+      "Cohle Smith",
+      "Reese Nobile"
+    ],
+    "venue": "The Sultan Room",
     "date": "1/23/2027",
     "time": "12:00 AM"
   },
@@ -6663,6 +6726,14 @@
   },
   {
     "artists": [
+      "Nina Lee"
+    ],
+    "venue": "David Rubenstein Atrium at Lincoln Center",
+    "date": "1/24/2027",
+    "time": "12:30 AM"
+  },
+  {
+    "artists": [
       "Eli Escobar"
     ],
     "venue": "Elsewhere",
@@ -6724,6 +6795,31 @@
   },
   {
     "artists": [
+      "Sham",
+      "Frances Chang"
+    ],
+    "venue": "ALPHAVILLE",
+    "date": "1/25/2027",
+    "time": "12:00 AM"
+  },
+  {
+    "artists": [
+      "Mollie Elizabeth"
+    ],
+    "venue": "Bowery Ballroom",
+    "date": "1/24/2027",
+    "time": "11:30 PM"
+  },
+  {
+    "artists": [
+      "Patti Smith"
+    ],
+    "venue": "Lincoln Center - David Geffen Hall",
+    "date": "1/25/2027",
+    "time": "12:00 AM"
+  },
+  {
+    "artists": [
       "Isabel van Gelder"
     ],
     "venue": "Mercury Lounge",
@@ -6738,6 +6834,14 @@
     "venue": "Warsaw",
     "date": "1/25/2027",
     "time": "12:30 AM"
+  },
+  {
+    "artists": [
+      "Mollie Elizabeth"
+    ],
+    "venue": "Bowery Ballroom",
+    "date": "1/25/2027",
+    "time": "11:30 PM"
   },
   {
     "artists": [
@@ -6854,20 +6958,20 @@
   },
   {
     "artists": [
-      "Joshua Idehen"
-    ],
-    "venue": "Baby's All Right",
-    "date": "1/29/2027",
-    "time": "02:30 AM"
-  },
-  {
-    "artists": [
       "Star Moles",
       "Sam and Louise Sullivan"
     ],
     "venue": "Baby's All Right",
     "date": "1/29/2027",
     "time": "12:00 AM"
+  },
+  {
+    "artists": [
+      "Joshua Idehen"
+    ],
+    "venue": "Baby's All Right",
+    "date": "1/29/2027",
+    "time": "02:30 AM"
   },
   {
     "artists": [
@@ -6881,11 +6985,20 @@
   },
   {
     "artists": [
-      "Hans Williams"
+      "Hans Williams",
+      "Lyla George"
     ],
     "venue": "Bowery Ballroom",
     "date": "1/29/2027",
     "time": "01:00 AM"
+  },
+  {
+    "artists": [
+      "Noah Pope"
+    ],
+    "venue": "David Rubenstein Atrium at Lincoln Center",
+    "date": "1/29/2027",
+    "time": "12:30 AM"
   },
   {
     "artists": [
@@ -6957,6 +7070,23 @@
   },
   {
     "artists": [
+      "Hans Williams",
+      "Lyla George"
+    ],
+    "venue": "Bowery Ballroom",
+    "date": "1/30/2027",
+    "time": "01:00 AM"
+  },
+  {
+    "artists": [
+      "Samantha Crain"
+    ],
+    "venue": "David Rubenstein Atrium at Lincoln Center",
+    "date": "1/30/2027",
+    "time": "12:30 AM"
+  },
+  {
+    "artists": [
       "Miss Bashful"
     ],
     "venue": "Elsewhere",
@@ -7018,6 +7148,15 @@
   },
   {
     "artists": [
+      "Lightris",
+      "Sero"
+    ],
+    "venue": "Trans-Pecos",
+    "date": "1/30/2027",
+    "time": "12:00 AM"
+  },
+  {
+    "artists": [
       "Blksmiith (DJ set)"
     ],
     "venue": "Trans-Pecos",
@@ -7066,6 +7205,14 @@
   },
   {
     "artists": [
+      "Daisy The Great"
+    ],
+    "venue": "David Rubenstein Atrium at Lincoln Center",
+    "date": "1/31/2027",
+    "time": "12:30 AM"
+  },
+  {
+    "artists": [
       "Conrad Taylor"
     ],
     "venue": "Elsewhere",
@@ -7082,17 +7229,6 @@
   },
   {
     "artists": [
-      "Film and Gender",
-      "XUR",
-      "IQUAN",
-      "Seraphine's Cleaver"
-    ],
-    "venue": "Hart Bar",
-    "date": "1/31/2027",
-    "time": "12:30 AM"
-  },
-  {
-    "artists": [
       "Hands First",
       "Marimacha",
       "Part Time Trauma",
@@ -7101,6 +7237,17 @@
     "venue": "Hart Bar",
     "date": "1/30/2027",
     "time": "11:30 PM"
+  },
+  {
+    "artists": [
+      "Film and Gender",
+      "XUR",
+      "IQUAN",
+      "Seraphine's Cleaver"
+    ],
+    "venue": "Hart Bar",
+    "date": "1/31/2027",
+    "time": "12:30 AM"
   },
   {
     "artists": [
@@ -7148,11 +7295,31 @@
   },
   {
     "artists": [
+      "Josephine Network",
+      "Kurt Baker"
+    ],
+    "venue": "TV EYE",
+    "date": "1/31/2027",
+    "time": "12:00 AM"
+  },
+  {
+    "artists": [
       "Joseph"
     ],
     "venue": "Union Pool",
     "date": "1/31/2027",
     "time": "12:00 AM"
+  },
+  {
+    "artists": [
+      "Madball",
+      "The S.E.T.",
+      "Cold Hard Steel",
+      "Negative Force"
+    ],
+    "venue": "Amityville Music Hall",
+    "date": "1/31/2027",
+    "time": "11:00 PM"
   },
   {
     "artists": [
@@ -7262,6 +7429,14 @@
   },
   {
     "artists": [
+      "Nour Harkati"
+    ],
+    "venue": "David Rubenstein Atrium at Lincoln Center",
+    "date": "2/5/2027",
+    "time": "12:30 AM"
+  },
+  {
+    "artists": [
       "Zack Fox",
       "NIGELTHREETIMES",
       "Cosmo"
@@ -7337,6 +7512,23 @@
   },
   {
     "artists": [
+      "Victoria Canal"
+    ],
+    "venue": "David Rubenstein Atrium at Lincoln Center",
+    "date": "2/6/2027",
+    "time": "12:30 AM"
+  },
+  {
+    "artists": [
+      "Marian Hill",
+      "Terror Jr"
+    ],
+    "venue": "Elsewhere",
+    "date": "2/6/2027",
+    "time": "12:00 AM"
+  },
+  {
+    "artists": [
       "Armlock"
     ],
     "venue": "Elsewhere",
@@ -7352,14 +7544,6 @@
     "venue": "Elsewhere",
     "date": "2/6/2027",
     "time": "03:30 AM"
-  },
-  {
-    "artists": [
-      "Marian Hill"
-    ],
-    "venue": "Elsewhere",
-    "date": "2/6/2027",
-    "time": "12:00 AM"
   },
   {
     "artists": [
@@ -7515,6 +7699,14 @@
     "venue": "Brooklyn Paramount",
     "date": "2/7/2027",
     "time": "12:00 AM"
+  },
+  {
+    "artists": [
+      "River Whyless"
+    ],
+    "venue": "David Rubenstein Atrium at Lincoln Center",
+    "date": "2/7/2027",
+    "time": "12:30 AM"
   },
   {
     "artists": [
@@ -7899,7 +8091,8 @@
   },
   {
     "artists": [
-      "Cloud Nothings (in the round)"
+      "Cloud Nothings (in the round)",
+      "Weird Nightmare"
     ],
     "venue": "(Le) Poisson Rouge",
     "date": "2/12/2027",
@@ -8065,6 +8258,14 @@
   },
   {
     "artists": [
+      "J.PERIOD (DJ)"
+    ],
+    "venue": "David Rubenstein Atrium at Lincoln Center",
+    "date": "2/14/2027",
+    "time": "12:30 AM"
+  },
+  {
+    "artists": [
       "Caskets",
       "Nerv",
       "True North"
@@ -8087,6 +8288,14 @@
       "Bridget St. John"
     ],
     "venue": "Stone Circle Theatre",
+    "date": "2/14/2027",
+    "time": "12:00 AM"
+  },
+  {
+    "artists": [
+      "PARKiNG"
+    ],
+    "venue": "Trans-Pecos",
     "date": "2/14/2027",
     "time": "12:00 AM"
   },
@@ -8118,6 +8327,14 @@
   },
   {
     "artists": [
+      "Nemzzz"
+    ],
+    "venue": "Bowery Ballroom",
+    "date": "2/16/2027",
+    "time": "12:00 AM"
+  },
+  {
+    "artists": [
       "CHVRCHES"
     ],
     "venue": "Brooklyn Steel",
@@ -8131,6 +8348,14 @@
     "venue": "Mercury Lounge",
     "date": "2/16/2027",
     "time": "02:00 AM"
+  },
+  {
+    "artists": [
+      "Sorcha Richardson"
+    ],
+    "venue": "Baby's All Right",
+    "date": "2/16/2027",
+    "time": "11:30 PM"
   },
   {
     "artists": [
@@ -8188,6 +8413,14 @@
   },
   {
     "artists": [
+      "Bing & Ruth"
+    ],
+    "venue": "(Le) Poisson Rouge",
+    "date": "2/17/2027",
+    "time": "11:00 PM"
+  },
+  {
+    "artists": [
       "Dermot Henry"
     ],
     "venue": "Main Drag Music",
@@ -8226,6 +8459,14 @@
     "venue": "Bowery Ballroom",
     "date": "2/19/2027",
     "time": "12:00 AM"
+  },
+  {
+    "artists": [
+      "Burnt Sugar the Arkestra Chamber"
+    ],
+    "venue": "David Rubenstein Atrium at Lincoln Center",
+    "date": "2/19/2027",
+    "time": "12:30 AM"
   },
   {
     "artists": [
@@ -8299,19 +8540,20 @@
   },
   {
     "artists": [
-      "Purity Ring (DJ Set)"
-    ],
-    "venue": "Elsewhere",
-    "date": "2/20/2027",
-    "time": "03:30 AM"
-  },
-  {
-    "artists": [
       "Ikkimel"
     ],
     "venue": "Elsewhere",
     "date": "2/20/2027",
     "time": "12:00 AM"
+  },
+  {
+    "artists": [
+      "Purity Ring (DJ Set)",
+      "Swordes (DJ Set)"
+    ],
+    "venue": "Elsewhere",
+    "date": "2/20/2027",
+    "time": "03:30 AM"
   },
   {
     "artists": [
@@ -8430,6 +8672,14 @@
       "Daniel Donato's Cosmic Country"
     ],
     "venue": "Beacon Theatre",
+    "date": "2/21/2027",
+    "time": "01:00 AM"
+  },
+  {
+    "artists": [
+      "jackzebra"
+    ],
+    "venue": "Bowery Ballroom",
     "date": "2/21/2027",
     "time": "01:00 AM"
   },
@@ -8609,14 +8859,6 @@
   },
   {
     "artists": [
-      "Zach Seabaugh"
-    ],
-    "venue": "Mercury Lounge",
-    "date": "2/24/2027",
-    "time": "02:00 AM"
-  },
-  {
-    "artists": [
       "Low Gap",
       "Jack Barksdale",
       "Tori Miller"
@@ -8624,6 +8866,14 @@
     "venue": "Mercury Lounge",
     "date": "2/23/2027",
     "time": "11:00 PM"
+  },
+  {
+    "artists": [
+      "Zach Seabaugh"
+    ],
+    "venue": "Mercury Lounge",
+    "date": "2/24/2027",
+    "time": "02:00 AM"
   },
   {
     "artists": [
@@ -8867,6 +9117,14 @@
   },
   {
     "artists": [
+      "Night Palace"
+    ],
+    "venue": "David Rubenstein Atrium at Lincoln Center",
+    "date": "2/28/2027",
+    "time": "12:30 AM"
+  },
+  {
+    "artists": [
       "Beach Vacation",
       "Makeout City",
       "Dead Love Triangle"
@@ -8901,7 +9159,7 @@
     ],
     "venue": "Metropolitan Museum of Art",
     "date": "2/27/2027",
-    "time": "05:00 PM"
+    "time": "09:00 PM"
   },
   {
     "artists": [
@@ -8910,7 +9168,7 @@
     ],
     "venue": "Metropolitan Museum of Art",
     "date": "2/27/2027",
-    "time": "09:00 PM"
+    "time": "05:00 PM"
   },
   {
     "artists": [
@@ -8941,16 +9199,6 @@
   },
   {
     "artists": [
-      "Layz",
-      "Samplifire",
-      "MVRDA"
-    ],
-    "venue": "The Brooklyn Monarch",
-    "date": "2/28/2027",
-    "time": "04:00 AM"
-  },
-  {
-    "artists": [
       "Escape the Fate",
       "The Word Alive",
       "Eyes Set To Kill",
@@ -8960,6 +9208,16 @@
     "venue": "The Brooklyn Monarch",
     "date": "2/27/2027",
     "time": "11:00 PM"
+  },
+  {
+    "artists": [
+      "Layz",
+      "Samplifire",
+      "MVRDA"
+    ],
+    "venue": "The Brooklyn Monarch",
+    "date": "2/28/2027",
+    "time": "04:00 AM"
   },
   {
     "artists": [
@@ -9058,7 +9316,7 @@
     ],
     "venue": "Blue Note",
     "date": "3/4/2027",
-    "time": "03:00 AM"
+    "time": "01:00 AM"
   },
   {
     "artists": [
@@ -9066,7 +9324,15 @@
     ],
     "venue": "Blue Note",
     "date": "3/4/2027",
-    "time": "01:00 AM"
+    "time": "03:00 AM"
+  },
+  {
+    "artists": [
+      "Katherine Li"
+    ],
+    "venue": "Bowery Ballroom",
+    "date": "3/4/2027",
+    "time": "12:00 AM"
   },
   {
     "artists": [
@@ -9131,6 +9397,14 @@
     "venue": "Bleecker Bell",
     "date": "3/6/2027",
     "time": "12:00 AM"
+  },
+  {
+    "artists": [
+      "Costa"
+    ],
+    "venue": "Bowery Ballroom",
+    "date": "3/6/2027",
+    "time": "01:00 AM"
   },
   {
     "artists": [
@@ -9326,16 +9600,16 @@
       "Carissa's Wierd"
     ],
     "venue": "Baby's All Right",
-    "date": "3/8/2027",
-    "time": "11:30 PM"
+    "date": "3/9/2027",
+    "time": "02:30 AM"
   },
   {
     "artists": [
       "Carissa's Wierd"
     ],
     "venue": "Baby's All Right",
-    "date": "3/9/2027",
-    "time": "02:30 AM"
+    "date": "3/8/2027",
+    "time": "11:30 PM"
   },
   {
     "artists": [
@@ -9353,7 +9627,7 @@
     ],
     "venue": "Blue Note",
     "date": "3/9/2027",
-    "time": "01:00 AM"
+    "time": "03:00 AM"
   },
   {
     "artists": [
@@ -9361,7 +9635,7 @@
     ],
     "venue": "Blue Note",
     "date": "3/9/2027",
-    "time": "03:00 AM"
+    "time": "01:00 AM"
   },
   {
     "artists": [
@@ -9370,6 +9644,15 @@
     "venue": "Bleecker Bell",
     "date": "3/10/2027",
     "time": "01:00 AM"
+  },
+  {
+    "artists": [
+      "Kaitlin Butts",
+      "Ava Hall"
+    ],
+    "venue": "Bowery Ballroom",
+    "date": "3/10/2027",
+    "time": "12:00 AM"
   },
   {
     "artists": [
@@ -9552,6 +9835,14 @@
     "venue": "Union Pool",
     "date": "3/13/2027",
     "time": "01:00 AM"
+  },
+  {
+    "artists": [
+      "Andrea Bejar"
+    ],
+    "venue": "Baby's All Right",
+    "date": "3/13/2027",
+    "time": "11:30 PM"
   },
   {
     "artists": [
@@ -9838,6 +10129,22 @@
   },
   {
     "artists": [
+      "Adam Weiner (of Low Cut Connie)"
+    ],
+    "venue": "City Winery",
+    "date": "3/18/2027",
+    "time": "10:00 PM"
+  },
+  {
+    "artists": [
+      "Adam Weiner (of Low Cut Connie)"
+    ],
+    "venue": "City Winery",
+    "date": "3/19/2027",
+    "time": "01:00 AM"
+  },
+  {
+    "artists": [
       "Matt Nathanson"
     ],
     "venue": "Gramercy Theatre",
@@ -9954,6 +10261,15 @@
     "venue": "(Le) Poisson Rouge",
     "date": "3/19/2027",
     "time": "10:00 PM"
+  },
+  {
+    "artists": [
+      "Spent",
+      "The Ladybug Transistor"
+    ],
+    "venue": "Mercury Lounge",
+    "date": "3/20/2027",
+    "time": "01:00 AM"
   },
   {
     "artists": [
@@ -10162,6 +10478,14 @@
   },
   {
     "artists": [
+      "Christeene"
+    ],
+    "venue": "Joe's Pub",
+    "date": "3/24/2027",
+    "time": "11:00 PM"
+  },
+  {
+    "artists": [
       "This Is The Kit"
     ],
     "venue": "(Le) Poisson Rouge",
@@ -10218,6 +10542,14 @@
       "Gloryhammer"
     ],
     "venue": "Irving Plaza",
+    "date": "3/25/2027",
+    "time": "11:00 PM"
+  },
+  {
+    "artists": [
+      "Christeene"
+    ],
+    "venue": "Joe's Pub",
     "date": "3/25/2027",
     "time": "11:00 PM"
   },
@@ -10295,11 +10627,27 @@
   },
   {
     "artists": [
+      "Christeene"
+    ],
+    "venue": "Joe's Pub",
+    "date": "3/27/2027",
+    "time": "01:30 AM"
+  },
+  {
+    "artists": [
       "Darlingside"
     ],
     "venue": "(Le) Poisson Rouge",
     "date": "3/26/2027",
     "time": "11:00 PM"
+  },
+  {
+    "artists": [
+      "Mandy, Indiana"
+    ],
+    "venue": "Market Hotel",
+    "date": "3/26/2027",
+    "time": "09:00 PM"
   },
   {
     "artists": [
@@ -10380,6 +10728,14 @@
   },
   {
     "artists": [
+      "Christeene"
+    ],
+    "venue": "Joe's Pub",
+    "date": "3/28/2027",
+    "time": "01:30 AM"
+  },
+  {
+    "artists": [
       "Christian Kuria"
     ],
     "venue": "(Le) Poisson Rouge",
@@ -10419,6 +10775,14 @@
     "venue": "Brooklyn Paramount",
     "date": "3/28/2027",
     "time": "11:00 PM"
+  },
+  {
+    "artists": [
+      "Christeene"
+    ],
+    "venue": "Joe's Pub",
+    "date": "3/29/2027",
+    "time": "12:30 AM"
   },
   {
     "artists": [
@@ -10558,6 +10922,14 @@
       "AKRIILA"
     ],
     "venue": "Knockdown Center",
+    "date": "4/1/2027",
+    "time": "11:00 PM"
+  },
+  {
+    "artists": [
+      "Memo PST"
+    ],
+    "venue": "TV EYE",
     "date": "4/1/2027",
     "time": "11:00 PM"
   },
@@ -10788,6 +11160,14 @@
   },
   {
     "artists": [
+      "Teenage Fanclub"
+    ],
+    "venue": "(Le) Poisson Rouge",
+    "date": "4/4/2027",
+    "time": "10:30 PM"
+  },
+  {
+    "artists": [
       "The Plot In You"
     ],
     "venue": "Terminal 5",
@@ -10801,6 +11181,14 @@
     "venue": "Brooklyn Steel",
     "date": "4/6/2027",
     "time": "12:00 AM"
+  },
+  {
+    "artists": [
+      "Helen"
+    ],
+    "venue": "Saint Vitus",
+    "date": "4/5/2027",
+    "time": "10:00 PM"
   },
   {
     "artists": [
@@ -11263,6 +11651,14 @@
     "venue": "Irving Plaza",
     "date": "4/16/2027",
     "time": "11:00 PM"
+  },
+  {
+    "artists": [
+      "The Man The Myth The Meatslab"
+    ],
+    "venue": "Night Club 101",
+    "date": "4/16/2027",
+    "time": "10:30 PM"
   },
   {
     "artists": [
@@ -11789,6 +12185,14 @@
   },
   {
     "artists": [
+      "Fat Dog"
+    ],
+    "venue": "Elsewhere",
+    "date": "4/28/2027",
+    "time": "11:00 PM"
+  },
+  {
+    "artists": [
       "Four Year Strong",
       "Drug Church",
       "Heart Attack Man",
@@ -11851,6 +12255,14 @@
       "Camp Bedford"
     ],
     "venue": "Bowery Palace",
+    "date": "4/30/2027",
+    "time": "11:00 PM"
+  },
+  {
+    "artists": [
+      "Beach Weather"
+    ],
+    "venue": "Domino",
     "date": "4/30/2027",
     "time": "11:00 PM"
   },
@@ -12712,11 +13124,38 @@
   },
   {
     "artists": [
+      "Windhand",
+      "Early Moods"
+    ],
+    "venue": "Saint Vitus",
+    "date": "6/19/2027",
+    "time": "10:00 PM"
+  },
+  {
+    "artists": [
       "Slayyyter"
     ],
     "venue": "Madison Square Garden",
     "date": "6/22/2027",
     "time": "12:00 AM"
+  },
+  {
+    "artists": [
+      "Slayyyter",
+      "The Dare"
+    ],
+    "venue": "Madison Square Garden",
+    "date": "6/23/2027",
+    "time": "12:00 AM"
+  },
+  {
+    "artists": [
+      "Joshua Slone",
+      "Phil Kane"
+    ],
+    "venue": "Brooklyn Steel",
+    "date": "6/24/2027",
+    "time": "11:30 PM"
   },
   {
     "artists": [
@@ -12782,6 +13221,15 @@
     "venue": "MetLife Stadium",
     "date": "7/15/2027",
     "time": "10:30 PM"
+  },
+  {
+    "artists": [
+      "Foo Fighters",
+      "Public Enemy"
+    ],
+    "venue": "Citi Field",
+    "date": "7/16/2027",
+    "time": "09:30 PM"
   },
   {
     "artists": [
